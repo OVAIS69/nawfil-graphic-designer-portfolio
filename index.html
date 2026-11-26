@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nawfil Khan — Graphic Designer</title>
+  <meta name="description" content="Portfolio of Nawfil Khan — graphic designer working across brand identity, luxury jewellery campaigns, FMCG packaging, esports key art and event posters.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&family=Inter:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ SKY BACKDROP ============ -->
+  <div class="sky" aria-hidden="true">
+    <div class="clouds">
+      <span class="cloud c1"></span>
+      <span class="cloud c2"></span>
+      <span class="cloud c3"></span>
+      <span class="cloud c4"></span>
+      <span class="cloud c5"></span>
+      <span class="cloud c6"></span>
+      <span class="cloud c7"></span>
+      <span class="cloud c8"></span>
+      <span class="cloud c9"></span>
+      <span class="cloud c10"></span>
+    </div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- --- reactbits-inspired floating elements --- -->
+  <div class="floating-lines">
+    <span class="line-ribbon ribbon-1"></span>
+    <span class="line-ribbon ribbon-2"></span>
+    <span class="line-ribbon ribbon-3"></span>
+    <span class="line-ribbon ribbon-4"></span>
+    <span class="line-ribbon ribbon-5"></span>
+  </div>
+  <div class="particle-cloud">
+    <span class="particle" style="--duration: 12s; --delay: 0s" var-delay="0s"></span>
+    <span class="particle" style="--duration: 18s; --delay: 3s" var-delay="3s"></span>
+    <span class="particle" style="--duration: 20s; --delay: 5s" var-delay="5s"></span>
+    <span class="particle" style="--duration: 15s; --delay: 2s" var-delay="2s"></span>
+    <span class="particle" style="--duration: 25s; --delay: 7s" var-delay="7s"></span>
+    <span class="particle" style="--duration: 16s; --delay: 1s" var-delay="1s"></span>
+    <span class="particle" style="--duration: 22s; --delay: 4s" var-delay="4s"></span>
+    <span class="particle" style="--duration: 14s; --delay: 6s" var-delay="6s"></span>
+    <span class="particle" style="--duration: 28s; --delay: 9s" var-delay="9s"></span>
+    <span class="particle" style="--duration: 11s; --delay: 8s" var-delay="8s"></span>
+  </div>
+  <div class="cursor-orb" id="cursorOrb" aria-hidden="true"></div>
+
+  <!-- --- reactbits-inspired extra elements --- -->
+  <div class="swarm-cursor" id="swarmCursor"></div>
+  <script>var swarmContainer = document.getElementById('swarmCursor');for(var i=0;i<15;i++){var p=document.createElement('div');p.className='swarm-particle';p.style.left=Math.random()*100+'%';p.style.top=Math.random()*100+'%';p.style.animationDuration=(Math.random()*15+10)+'s';p.style.animationDelay=Math.random()*5+'s';swarmContainer.appendChild(p);}</script>
+
+  <!-- floating orbs --->
+  <div class="floating-orb" style="--orb-left: 10%; --orb-top: 20%; --orb-size: 32px; --orb-color: rgba(31, 107, 156, 0.3); --orb-opacity: 0.5; --duration: 20s"></div>
+  <div class="floating-orb" style="--orb-left: 70%; --orb-top: 60%; --orb-size: 20px; --orb-color: rgba(180, 140, 220, 0.2); --orb-opacity: 0.4; --duration: 24s"></div>
+  <div class="floating-orb" style="--orb-left: 45%; --orb-top: 75%; --orb-size: 28px; --orb-color: rgba(31, 107, 156, 0.35); --orb-opacity: 0.6; --duration: 18s"></div>
+
+  <!-- ============ FLOATING NAV ============ -->
+  <header class="nav-shell" id="navShell">
+    <div class="nav-pill pop" style="--pop-delay: 0.05s">
+      <a class="nav-brand" href="#top">
+        <span class="nav-name">Nawfil Khan</span>
+        <span class="nav-role">Graphic Designer</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <a class="nav-email" href="mailto:khannawfil@gmail.com">
+        <span class="nav-email-dot" aria-hidden="true"></span>
+        <span>khannawfil@gmail.com</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+  <!-- reveal markers for on-load entrance --->
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-marker hero-marker--left pop" style="--pop-delay: 0.95s">
+        <span class="plus" aria-hidden="true">+</span>
+        <span class="marker-txt">NO. 001 — PORTFOLIO ISSUE</span>
+      </div>
+      <div class="hero-marker hero-marker--right pop" style="--pop-delay: 1s">
+        <span class="marker-txt">MUMBAI, IN — GRAPHIC DESIGNER</span>
+        <span class="plus" aria-hidden="true">+</span>
+      </div>
+
+      <div class="hero-center">
+        <div class="currently pop" style="--pop-delay: 0.16s">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="currently-label">currently:</span>
+          <span class="currently-value" id="currentlyValue">designing brand identities</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="line line-soft pop" style="--pop-delay: 0.28s">Design.</span>
+          <span class="line line-outline pop" style="--pop-delay: 0.4s">Direct.</span>
+          <span class="line line-italic pop" style="--pop-delay: 0.52s">Tell stories.</span>
+        </h1>
+
+        <p class="hero-note pop" style="--pop-delay: 0.66s">
+          <span>Nawfil Khan</span>
+          <span class="hero-note-sep" aria-hidden="true">/</span>
+          <span>Brand identity · Packaging · Key art</span>
+        </p>
+      </div>
+
+      <a class="hero-scroll pop" href="#work" style="--pop-delay: 0.8s">
+        <span>selected work</span>
+        <span class="scroll-arrow" aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <!-- ============ INTRO ============ -->
+    <section class="intro reveal-on-load reveal-on-load-delay-1" style="--ease: cubic-bezier(0.16, 1, 0.3, 1);">
+      <div class="container">
+        <div class="intro-card reveal">
+          <div class="intro-top">
+            <span class="kicker">// THE PRACTICE</span>
+            <span class="kicker">EST. 2021</span>
+          </div>
+
+          <div class="intro-main">
+            <p class="intro-lede">
+              I’m <strong>Nawfil</strong> — a graphic designer who turns a brief into a visual system that has to work in a shop window, a product page and a stadium screen at the same time.
+            </p>
+
+            <p class="intro-body">
+              Luxury jewellery identity and campaign art, FMCG packaging promos, esports key art and festival posters. Every piece is built on deliberate hierarchy, typographic discipline and retouching done by hand — then prepared properly for print or screen.
+            </p>
+          </div>
+
+          <div class="intro-stats">
+            <div class="stat">
+              <span class="stat-num">44</span>
+              <span class="stat-lbl">Pieces in this issue</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">04</span>
+              <span class="stat-lbl">Core disciplines</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">100%</span>
+              <span class="stat-lbl">Original artwork</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">2026</span>
+              <span class="stat-lbl">Latest campaign</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="work" id="work" reveal-on-load-delay-2>
+      <div class="container">
+
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker kicker--sky">// SELECTED PROJECTS</span>
+            <h2 class="section-title">The work itself.</h2>
+          </div>
+          <div class="section-side">
+            <span class="kicker kicker--sky">4 PROJECTS · 44 ARTWORKS</span>
+          </div>
+        </div>
+
+        <!-- Featured projects -->
+        <div class="project-grid" id="projectGrid">
+
+          <article class="project-card reveal" data-cat="jewellery">
+            <div class="project-media">
+              <span class="year-badge">2026</span>
+              <img src="assets/Screenshot 2026-11-26 210542.png" alt="MSJ Fine Jewellery emerald and gold necklace campaign artwork">
+            </div>
+            <div class="project-body">
+              <span class="project-eyebrow">Luxury Brand Identity</span>
+              <h3 class="project-title">MSJ Fine Jewellery — Identity, Print &amp; a 25-Piece Campaign Library</h3>
+              <p class="project-desc">
+                A complete identity for a fine-jewellery house: monogram, double-sided gold-foil stationery, and a campaign system spanning kundan, polki and gemstone collections.
+              </p>
+              <div class="tags">
+                <span class="tag">Brand Identity</span>
+                <span class="tag">Print Collateral</span>
+                <span class="tag">Art Direction</span>
+                <span class="tag">Campaign Creatives</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-cat="fmcg">
+            <div class="project-media">
+              <span class="year-badge">2026</span>
+              <img src="assets/Screenshot 2026-11-26 211049.png" alt="Mison Masala buy two get one free promotional creative">
+            </div>
+            <div class="project-body">
+              <span class="project-eyebrow">FMCG Packaging &amp; Promos</span>
+              <h3 class="project-title">Mison Masala — Retail Campaigns, Combo Offers &amp; Recipe Ads</h3>
+              <p class="project-desc">
+                Appetite-first promotional design for a spice brand: offer-led layouts, combo merchandising, recipe storytelling and pack retouching built for feed and shelf.
+              </p>
+              <div class="tags">
+                <span class="tag">Packaging Promo</span>
+                <span class="tag">Retail Marketing</span>
+                <span class="tag">Pack Retouching</span>
+                <span class="tag">Digital Ads</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-cat="keyart">
+            <div class="project-media">
+              <span class="year-badge">2026</span>
+              <img src="assets/Screenshot 2026-11-26 205540.png" alt="Esports grand finals key art with two players">
+            </div>
+            <div class="project-body">
+              <span class="project-eyebrow">Key Art &amp; Event Branding</span>
+              <h3 class="project-title">Apex Gaming &amp; Campus Fests — Key Art, Banners &amp; Poster Runs</h3>
+              <p class="project-desc">
+                High-energy key art for tournaments and college fests: layered lighting, player cutout retouching, countdown posters and wide-format digital banners.
+              </p>
+              <div class="tags">
+                <span class="tag">Esports Key Art</span>
+                <span class="tag">Photomanipulation</span>
+                <span class="tag">Event Postering</span>
+                <span class="tag">Digital Banners</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-cat="product">
+            <div class="project-media">
+              <span class="year-badge">2026</span>
+              <img src="assets/Screenshot 2026-11-26 211538.png" alt="Dot and Key skincare hydration advertising creative">
+            </div>
+            <div class="project-body">
+              <span class="project-eyebrow">Product &amp; Lifestyle Ads</span>
+              <h3 class="project-title">Dot &amp; Key × Vinut — Product Advertising &amp; Benefit-Led Layouts</h3>
+              <p class="project-desc">
+                Clean product storytelling for skincare and beverage brands — benefit callouts, ingredient imagery and colour-graded pack hero shots.
+              </p>
+              <div class="tags">
+                <span class="tag">Product Retouch</span>
+                <span class="tag">Beauty</span>
+                <span class="tag">Beverage</span>
+                <span class="tag">Social Ads</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Archive -->
+        <div class="archive-head reveal" id="archive">
+          <div>
+            <span class="kicker kicker--sky">// FULL ARCHIVE</span>
+            <h3 class="archive-title">Projects</h3>
+          </div>
+          <span class="archive-counter"><span id="archiveCount">44</span> PIECES</span>
+        </div>
+
+
+        <div class="archive-grid" id="archiveGrid"></div>
+
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="process" id="process" reveal-on-load-delay-3>
+      <div class="container">
+        <div class="process-head reveal">
+          <span class="kicker kicker--sky">MY PROCESS · 4 DRAWERS</span>
+          <span class="kicker kicker--sky">Pull a drawer to open it ↓</span>
+        </div>
+
+        <div class="drawers" id="drawers">
+
+          <div class="drawer is-open">
+            <button class="drawer-handle" aria-expanded="true">
+              <span class="drawer-left">
+                <span class="drawer-num">01</span>
+                <span class="drawer-name">Concept &amp; visual direction</span>
+              </span>
+              <span class="drawer-right">
+                <span class="drawer-tag">Research · Mood</span>
+                <span class="drawer-arrow" aria-hidden="true">↓</span>
+              </span>
+            </button>
+            <div class="drawer-body">
+              <div class="drawer-inner">
+                <div class="drawer-copy">
+                  <h4>Finding the story before the layout</h4>
+                  <p>Every brief starts with the audience, not the canvas. Reference boards, colour studies, lighting notes and a written direction — so the first visual is already the right one.</p>
+                  <ul class="drawer-list">
+                    <li>Visual moodboards &amp; reference curation</li>
+                    <li>Type pairing — serif heritage vs. modern mono</li>
+                    <li>Colour, lighting &amp; material studies</li>
+                  </ul>
+                </div>
+                <figure class="drawer-media">
+                  <img src="assets/Screenshot 2026-11-26 210510.png" alt="Polish bridal jewellery set used as a mood study">
+                  <figcaption>FIG 1.1 — MSJ campaign direction</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <div class="drawer">
+            <button class="drawer-handle" aria-expanded="false">
+              <span class="drawer-left">
+                <span class="drawer-num">02</span>
+                <span class="drawer-name">Identity &amp; layout architecture</span>
+              </span>
+              <span class="drawer-right">
+                <span class="drawer-tag">Grid · Type</span>
+                <span class="drawer-arrow" aria-hidden="true">↓</span>
+              </span>
+            </button>
+            <div class="drawer-body">
+              <div class="drawer-inner">
+                <div class="drawer-copy">
+                  <h4>Systems that survive contact with production</h4>
+                  <p>A mark, a type scale, a grid and a set of rules — built so a junior can apply it and the brand still looks like itself six months later.</p>
+                  <ul class="drawer-list">
+                    <li>Monogram &amp; identity marks</li>
+                    <li>Optical alignment and typographic hierarchy</li>
+                    <li>Stationery, packaging and print specification</li>
+                  </ul>
+                </div>
+                <figure class="drawer-media">
+                  <img src="assets/Screenshot 2026-11-26 205404.png" alt="MSJ Jewellery business card front with gold monogram">
+                  <figcaption>FIG 1.2 — MSJ identity system</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <div class="drawer">
+            <button class="drawer-handle" aria-expanded="false">
+              <span class="drawer-left">
+                <span class="drawer-num">03</span>
+                <span class="drawer-name">Retouching &amp; image craft</span>
+              </span>
+              <span class="drawer-right">
+                <span class="drawer-tag">Composite · Grade</span>
+                <span class="drawer-arrow" aria-hidden="true">↓</span>
+              </span>
+            </button>
+            <div class="drawer-body">
+              <div class="drawer-inner">
+                <div class="drawer-copy">
+                  <h4>Cutouts, lighting and believable depth</h4>
+                  <p>Jewellery needs fire in the stones; a player portrait needs rim light that isn’t there. This is where raw material becomes a commercial-grade hero image.</p>
+                  <ul class="drawer-list">
+                    <li>Product isolation, shadow casting &amp; reflection</li>
+                    <li>Multi-pass lighting and colour grading</li>
+                    <li>Particle, glow and atmosphere for key art</li>
+                  </ul>
+                </div>
+                <figure class="drawer-media">
+                  <img src="assets/Screenshot 2026-11-26 205615.png" alt="Retouched player key art portrait with dramatic lighting">
+                  <figcaption>FIG 1.3 — Key art lighting pass</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <div class="drawer">
+            <button class="drawer-handle" aria-expanded="false">
+              <span class="drawer-left">
+                <span class="drawer-num">04</span>
+                <span class="drawer-name">Rollout &amp; production delivery</span>
+              </span>
+              <span class="drawer-right">
+                <span class="drawer-tag">Scale · Print</span>
+                <span class="drawer-arrow" aria-hidden="true">↓</span>
+              </span>
+            </button>
+            <div class="drawer-body">
+              <div class="drawer-inner">
+                <div class="drawer-copy">
+                  <h4>One idea, every format it has to live in</h4>
+                  <p>Resizing isn’t design — re-composing is. Each piece is rebuilt for its own ratio, then exported with the correct profile so nothing shifts at the printer.</p>
+                  <ul class="drawer-list">
+                    <li>Feeds: 1:1, 4:5, 9:16 and wide banners</li>
+                    <li>CMYK, 300 DPI, bleed and pre-press checks</li>
+                    <li>Conversion-focused offer layouts</li>
+                  </ul>
+                </div>
+                <figure class="drawer-media">
+                  <img src="assets/Screenshot 2026-11-26 211104.png" alt="Mison Masala combo offer creative in wide format">
+                  <figcaption>FIG 1.4 — Masala Fest rollout</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about" reveal-on-load-delay-4>
+      <div class="container">
+        <div class="about-head reveal">
+          <span class="kicker kicker--sky">EXPERIENCES THAT SHAPED THE DESIGNER</span>
+          <h2 class="about-title">Four chapters, one practice.</h2>
+          <p class="about-sub">A discipline built on commercial briefs, tight production deadlines and an obsession with detail.</p>
+        </div>
+
+        <div class="chapters">
+          <article class="chapter reveal">
+            <span class="chapter-num">CHAPTER 01</span>
+            <h3 class="chapter-title">Luxury &amp; brand sensibility</h3>
+            <p class="chapter-text">Designing for things that are bought on feeling. How restrained typography, warm neutrals and controlled lighting raise perceived value from high street to heirloom.</p>
+            <span class="chapter-badge">Identity &amp; Print</span>
+          </article>
+
+          <article class="chapter reveal">
+            <span class="chapter-num">CHAPTER 02</span>
+            <h3 class="chapter-title">Commercial FMCG advertising</h3>
+            <p class="chapter-text">Designing for the shelf and the scroll. Appetite appeal, punchy offer hierarchy and pack callouts that have one second to convert a browser into a buyer.</p>
+            <span class="chapter-badge">Packaging &amp; Promo</span>
+          </article>
+
+          <article class="chapter reveal">
+            <span class="chapter-num">CHAPTER 03</span>
+            <h3 class="chapter-title">Key art &amp; dynamic composition</h3>
+            <p class="chapter-text">Working with energy: dramatic rim light, particle integration, player cutout retouching and sports-editorial layout for tournaments, fests and launches.</p>
+            <span class="chapter-badge">Key Art &amp; VFX</span>
+          </article>
+
+          <article class="chapter reveal">
+            <span class="chapter-num">CHAPTER 04</span>
+            <h3 class="chapter-title">Technical precision &amp; delivery</h3>
+            <p class="chapter-text">Design is only as good as its output. Colour profiles, crisp vectors, correct bleed, and pixel-perfect rebuilds for every ratio a campaign has to appear in.</p>
+            <span class="chapter-badge">Production &amp; Pre-Press</span>
+          </article>
+        </div>
+
+        <div class="toolstrip reveal">
+          <div class="toolstrip-left">
+            <span class="toolstrip-prompt">nawfil@studio:~$</span>
+            <span class="toolstrip-cmd">status --creative</span>
+            <span class="toolstrip-cursor" aria-hidden="true">█</span>
+          </div>
+          <div class="toolstrip-right">
+            <span>PHOTOSHOP</span>
+            <span>ILLUSTRATOR</span>
+            <span>INDESIGN</span>
+            <span>AFTER EFFECTS</span>
+            <span>FIGMA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" reveal-on-load-delay-5>
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-top">
+            <span class="status-dot status-dot--live" aria-hidden="true"></span>
+            <span class="kicker kicker--light">OPEN FOR FREELANCE &amp; COMMISSIONS</span>
+          </div>
+
+          <h2 class="contact-title">
+            Have a project in mind?<br>
+            <span class="contact-italic">Let’s make it worth looking at.</span>
+          </h2>
+
+          <p class="contact-sub">Brand identity, campaign art, packaging promos, key art and retainer design work.</p>
+
+          <div class="contact-actions">
+            <a class="contact-email" href="mailto:khannawfil@gmail.com">
+              <span class="contact-email-label">Email</span>
+              <span class="contact-email-value">khannawfil@gmail.com</span>
+              <svg class="contact-email-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+
+            <button class="copy-btn" id="copyBtn" type="button">
+              <span id="copyLabel">Copy address</span>
+            </button>
+          </div>
+        </div>
+
+        <footer class="colophon">
+          <div class="colophon-left">
+            <span class="colophon-name">Nawfil Khan</span>
+            <span class="colophon-role">Graphic Designer · Portfolio Issue No. 001</span>
+          </div>
+          <div class="colophon-mid">
+            <a href="mailto:khannawfil@gmail.com">khannawfil@gmail.com</a>
+          </div>
+          <div class="colophon-right">
+            <span>Selected work, 2021—2026</span>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Artwork viewer" hidden>
+    <button class="lb-close" id="lbClose" aria-label="Close viewer">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous artwork">←</button>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next artwork">→</button>
+    <figure class="lb-figure">
+      <img id="lbImage" src="" alt="">
+      <figcaption class="lb-caption">
+        <h4 id="lbTitle"></h4>
+        <p class="lb-desc" id="lbDesc"></p>
+        <p class="lb-foot"><span class="lb-count" id="lbCount"></span><span>Nawfil Khan · 2026</span></p>
+      </figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
